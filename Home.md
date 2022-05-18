@@ -32,20 +32,29 @@
 - [Perbaikan] Perbaikan kesalahan waktu
 - [Penambahan] Fitur Cak Pembaruan Otomatis saat terhubung ke internet
 - [Penambahan] Fitur laporan bug
+- [Perubahan] Persyaratan Sistem Net Framework 4.0
 
 [[Unduh](https://google.com)]
 
 ### Bel Sekolah Gratis Rev. 17.09.30
--
--
--
--
+- [Persyaratan] Net Framework 3.5
+- [Persyaratan] Microsoft Office 2003 keatas
+- [Penambahan] Jadwal Matrikulasi
+- [Penambahan] Tab Petunjuk Penggunaan
+- [Penambahan] Tab Tentang Aplikasi
+- [Perbaikan] Antar Muka Metro Framework
+- [Perbaikan] BUG Bel Otomatis
+
+
+[[Unduh](https://google.com)]
 
 ### Bel Sekolah Gratis Rev. 17.08.17
--
--
--
--
+- [Persyaratan] Net Framework 3.5
+- [Persyaratan] Microsoft Office 2003 keatas
+- [Perbaikan] BUG Bel Otomatis
+
+[[Unduh](https://google.com)]
+
 ## Fitur dan Pengaturan Bel Sekolah Gratis (hingga saat ini)
 
 ### Ganti logo sekolah
@@ -85,7 +94,7 @@
 
 
 ### Ganti nada bel pada jadwal
-- Klik tombol atur yang berada di sebelah kanan jam pada jadwal
+- Klik tombol set nada yang berada di sebelah kanan jam pada jadwal
 - Kemudian tentukan nada yang diinginkan kemudian klik _Open_
 - [Tips] Untuk melihat nada yang sebelumnya diterapkan, cukup letakan kunsor di atas tombol Atur
 
