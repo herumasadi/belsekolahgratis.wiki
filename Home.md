@@ -1,0 +1,121 @@
+# Selamat datang di Halaman Bel Sekolah Gratis !
+
+## Bel Sekolah Gratis Rev.22.08.17 dirilis !
+![](https://asset-a.grid.id/crop/0x0:0x0/360x240/photo/2020/04/09/663219154.png)
+
+### Bel Sekolah Gratis Rev. 22.08.17
+- [Penambahan] Fitur untuk merubah Logo Sekolah sendiri
+- [Penambahan] Fitur untuk merubah Nama Sekolah sendiri
+- [Penambahan] Fitur format penulisan jam otomatis hh:mm:dd
+- [Penambahan] Fitur tanggal
+- [Penambahan] Fitur kunci jadwal
+- [Penambahan] Nada standar bel hingga jam ke 10
+- [Penambahan] Fitur cek update secara manual
+- [Penambahan] Fitur cek update otomatis pada jam 00:00:00
+- [Penambahan] Fitur cek internet secara berkala (status online /offline)
+- [Penambahan] Error handling ketika terjadi kendala jaringan
+- [Perbaikan] Penataan ulang Antar Muka
+- [Perbaikan] BUG pada "Opsi Otomatis" pada jam 00:00:00
+- [Perbaikan] BUG jendela update
+- [Perbaikan] BUG cek update otomatis saat terhubung Internet
+- [Perbaikan] Penataan ulang bahasa
+- [Perubahan] Pemisahan Hari Selasa s/d Kamis menjadi Selasa, Rabu, Kamis
+
+[[Unduh](https://google.com)]
+
+### Bel Sekolah Gratis Rev. 20.08.17
+- [Perbaikan] BUG fitur "Atur Hari Otomatis"saat pergantian hari
+- [Perbaikan] Penataan ulang bahasa
+- [Perubahan] Persyaratan sistem Netframework 4.0 untuk mendukung Sistem Operasi Windows10
+- [Perbaikan] Pembaruan tampilan antar muka
+- [Perbaikan] Perbaikan kesalahan waktu
+- [Penambahan] Fitur Cak Pembaruan Otomatis saat terhubung ke internet
+- [Penambahan] Fitur laporan bug
+
+[[Unduh](https://google.com)]
+
+### Bel Sekolah Gratis Rev. 17.09.30
+-
+-
+-
+-
+
+### Bel Sekolah Gratis Rev. 17.08.17
+-
+-
+-
+-
+## Fitur dan Pengaturan (versi terbaru)
+
+### Ganti logo sekolah
+- Klik bagian logo
+- Pilih dan tentukan logo baru kemudian klik open
+- Logo telah berhasil dirubah
+
+### Ganti nama sekolah
+- Klik _(Nama Sekolah Masih Kosong)_
+- Tulis nama baru lalu klik _Enter_ atau _Terapkan_
+
+### Atur waktu secara akurat (via internet)
+- Kilk pada jam
+- Setelah muncul jendela _Date and Time_ pastikan _Time Zone_ menggunakan **(UTC+07:00) Bangkok, Hanoi, Jakarta**
+- Klik tab _Internet Time_
+- Klik _Change settings.._
+- Klik _Update now_ dan tunggu hingga jam muncul
+- Anda bisa berpindah _server_ jika update gagal
+- Klik _Oke_ untuk menyimpan
+
+### Atur jam pada setiap jadwal di hari tertentu
+- Matikan fitur _Opsi Otomatis_ terlebih dahulu
+- Pilih jadwal hari yang akan di atur
+- Ganti keterangan, jam dan nada
+- Kemudian jangan lupa klik simpan
+- [Info] Untuk jadwal ujian dan romadhon tidak dapat menggunakan Opsi Otomatis
+
+### Ganti keterangan jam pada jadwal
+- klik pada keterangan jam
+- Masukan keterangan yang di inginkan
+- Kemudian kilk _Enter_ atau _Terapkan_
+
+### Ganti jam pada jadwal
+- Masukan jam pada kotak dengan format hh:mm:ss
+- [Tips] Ketikan digit angka secara langsung, format akan otomatis berubah enjadi hh:mm:ss
+- [Tips] Klik _enter_ untuk menuju kotak jam berikutnya
+- Jangan lupa klik Simpan
+
+### Bel menyala otomatis saat waktunya tiba
+- Bel otomatis akan menyala ketika jadwal dan jam sudah tiba
+- Pastikan memilih hari terlebih dahulu sebelum mengatur jadwal
+- Jangan lupa untuk menyimpan
+
+### Atur jadwal bel setiap hari otomatis (berdasarkan hari)
+- Berikan tanda centang pada Opsi Otomatis dengan cara klik pada kotak ceklist
+- Jadwal otomatis akan menyesuaikan hari dengan waktu di komputer
+
+### Tentukan nada bel di setiap jam yang berbeda
+- Klik tombol atur yang berada di sebelah kanan jam pada jadwal
+- Kemudian tentukan nada yang diinginkan kemudian klik _Open_
+- [Tips] Untuk melihat nada yang sebelumnya diterapkan, cukup letakan kunsor di atas tombol Atur
+
+### Bonus pilihan nada bel menarik
+- Kami memberi nada _standar_ tambahan baru pada versi 22.08.17 keatas
+- Untuk menemukannya dapat membuka direktori _C:\Bell Sekolah\Sound\Standar_
+
+### Fitur untuk membisukan aplikasi lain
+- Klik pada tombol _Volume Mixer_
+- Klik Mute Speaker atau kecilkan volume aplikasi yang diinginkan
+
+### Cek pembaruan manual dan otomatis
+- Bel akan otomatis mengecek pembaruan setiap pergantian hari dan ketika mulai dijalankan
+- Untuk cek secara manual, klik pada label versi yang ada diatas jam
+- [Tips] Pastikan komputer terhubug dengan internet
+
+### Cek status jaringan
+- Bel otomatis memberikan keterangn Online/Offline pada keterangan versi ketika terjadi perubahan jadingan
+
+### Penyesuaian database
+- [Info] Pada versi terbaru mengalami beberapa perubahan penyusunan database
+- [Info] Tidak perlu khawatir terhadap pengaturan lama
+- [Info] Bel akan otomatis melakukan penyesuaian database secara otomatis
+- [Peringatan] Kesalahan melakukan perubahan database secara mandiri dapat mengakibatkan aplikasi gagal berjalan.
+- [Info] Database yang kami gunakan sengaja tidak kami kunci untuk memudahkan pengaturan bagi yang memahami database pada kondisi tertentu
