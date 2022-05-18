@@ -1,4 +1,4 @@
-# Selamat datang di Halaman Bel Sekolah Gratis | Dari Indonesia untuk Indonesia
+# Selamat datang di Halaman Bel Sekolah Gratis |     Dari Indonesia untuk Indonesia
 
 
 ## Bel Sekolah Gratis Rev.22.08.17 dirilis !
