@@ -45,12 +45,11 @@
 -
 -
 -
-## Fitur dan Pengaturan (versi terbaru)
+## Fitur dan Pengaturan Bel Sekolah Gratis (hingga saat ini)
 
 ### Ganti logo sekolah
 - Klik bagian logo
 - Pilih dan tentukan logo baru kemudian klik open
-- Logo telah berhasil dirubah
 
 ### Ganti nama sekolah
 - Klik _(Nama Sekolah Masih Kosong)_
@@ -68,7 +67,7 @@
 ### Atur jam pada setiap jadwal di hari tertentu
 - Matikan fitur _Opsi Otomatis_ terlebih dahulu
 - Pilih jadwal hari yang akan di atur
-- Ganti keterangan, jam dan nada
+- Ganti keterangan, jam dan nada pada tombol Atur
 - Kemudian jangan lupa klik simpan
 - [Info] Untuk jadwal ujian dan romadhon tidak dapat menggunakan Opsi Otomatis
 
@@ -84,13 +83,13 @@
 - Jangan lupa klik Simpan
 
 ### Bel menyala otomatis saat waktunya tiba
-- Bel otomatis akan menyala ketika jadwal dan jam sudah tiba
-- Pastikan memilih hari terlebih dahulu sebelum mengatur jadwal
-- Jangan lupa untuk menyimpan
+- [Info] Bel otomatis akan menyala ketika jadwal dan jam sudah tiba
+- [Info] Pastikan memilih hari terlebih dahulu sebelum mengatur jadwal
+- [Info] Jangan lupa untuk menyimpan
 
 ### Atur jadwal bel setiap hari otomatis (berdasarkan hari)
 - Berikan tanda centang pada Opsi Otomatis dengan cara klik pada kotak ceklist
-- Jadwal otomatis akan menyesuaikan hari dengan waktu di komputer
+- [Info] Jadwal otomatis akan menyesuaikan hari dengan waktu di komputer
 
 ### Tentukan nada bel di setiap jam yang berbeda
 - Klik tombol atur yang berada di sebelah kanan jam pada jadwal
@@ -98,20 +97,20 @@
 - [Tips] Untuk melihat nada yang sebelumnya diterapkan, cukup letakan kunsor di atas tombol Atur
 
 ### Bonus pilihan nada bel menarik
-- Kami memberi nada _standar_ tambahan baru pada versi 22.08.17 keatas
-- Untuk menemukannya dapat membuka direktori _C:\Bell Sekolah\Sound\Standar_
+- [Info] Kami memberi nada _standar_ tambahan baru pada versi 22.08.17 keatas
+- [Info] Untuk menemukannya dapat membuka direktori _C:\Bell Sekolah\Sound\Standar_
 
 ### Fitur untuk membisukan aplikasi lain
 - Klik pada tombol _Volume Mixer_
 - Klik Mute Speaker atau kecilkan volume aplikasi yang diinginkan
 
 ### Cek pembaruan manual dan otomatis
-- Bel akan otomatis mengecek pembaruan setiap pergantian hari dan ketika mulai dijalankan
-- Untuk cek secara manual, klik pada label versi yang ada diatas jam
+- [Info] Bel akan otomatis mengecek pembaruan setiap pergantian hari dan ketika mulai dijalankan
+- [Info] Untuk cek secara manual, klik pada label versi yang ada diatas jam
 - [Tips] Pastikan komputer terhubug dengan internet
 
 ### Cek status jaringan
-- Bel otomatis memberikan keterangn Online/Offline pada keterangan versi ketika terjadi perubahan jadingan
+- [Info] Bel otomatis memberikan keterangn Online/Offline pada keterangan versi ketika terjadi perubahan jadingan
 
 ### Penyesuaian database
 - [Info] Pada versi terbaru mengalami beberapa perubahan penyusunan database
