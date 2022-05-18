@@ -2,59 +2,8 @@
 
 
 ## Bel Sekolah Gratis Rev.22.08.17 dirilis !
-![](https://asset-a.grid.id/crop/0x0:0x0/360x240/photo/2020/04/09/663219154.png)
 
-### Bel Sekolah Gratis Rev. 22.08.17
-- [Penambahan] Fitur untuk merubah Logo Sekolah sendiri
-- [Penambahan] Fitur untuk merubah Nama Sekolah sendiri
-- [Penambahan] Fitur format penulisan jam otomatis hh:mm:dd
-- [Penambahan] Fitur tanggal
-- [Penambahan] Fitur kunci jadwal
-- [Penambahan] Nada standar bel hingga jam ke 10
-- [Penambahan] Fitur cek update secara manual
-- [Penambahan] Fitur cek update otomatis pada jam 00:00:00
-- [Penambahan] Fitur cek internet secara berkala (status online /offline)
-- [Penambahan] Error handling ketika terjadi kendala jaringan
-- [Perbaikan] Penataan ulang Antar Muka
-- [Perbaikan] BUG pada "Opsi Otomatis" pada jam 00:00:00
-- [Perbaikan] BUG jendela update
-- [Perbaikan] BUG cek update otomatis saat terhubung Internet
-- [Perbaikan] Penataan ulang bahasa
-- [Perubahan] Pemisahan Hari Selasa s/d Kamis menjadi Selasa, Rabu, Kamis
-
-[[Unduh](https://google.com)]
-
-### Bel Sekolah Gratis Rev. 20.08.17
-- [Perbaikan] BUG fitur "Atur Hari Otomatis"saat pergantian hari
-- [Perbaikan] Penataan ulang bahasa
-- [Perubahan] Persyaratan sistem Netframework 4.0 untuk mendukung Sistem Operasi Windows10
-- [Perbaikan] Pembaruan tampilan antar muka
-- [Perbaikan] Perbaikan kesalahan waktu
-- [Penambahan] Fitur Cak Pembaruan Otomatis saat terhubung ke internet
-- [Penambahan] Fitur laporan bug
-- [Perubahan] Persyaratan Sistem Net Framework 4.0
-
-[[Unduh](https://google.com)]
-
-### Bel Sekolah Gratis Rev. 17.09.30
-- [Persyaratan] Net Framework 3.5
-- [Persyaratan] Microsoft Office 2003 keatas
-- [Penambahan] Jadwal Matrikulasi
-- [Penambahan] Tab Petunjuk Penggunaan
-- [Penambahan] Tab Tentang Aplikasi
-- [Perbaikan] Antar Muka Metro Framework
-- [Perbaikan] BUG Bel Otomatis
-
-
-[[Unduh](https://google.com)]
-
-### Bel Sekolah Gratis Rev. 17.08.17
-- [Persyaratan] Net Framework 3.5
-- [Persyaratan] Microsoft Office 2003 keatas
-- [Perbaikan] BUG Bel Otomatis
-
-[[Unduh](https://google.com)]
-
+***
 ## Fitur dan Pengaturan Bel Sekolah Gratis (hingga saat ini)
 
 ### Ganti logo sekolah
@@ -130,3 +79,80 @@
 - [Info] Bel akan otomatis melakukan penyesuaian database secara otomatis
 - [Peringatan] Kesalahan melakukan perubahan database secara mandiri dapat mengakibatkan aplikasi gagal berjalan.
 - [Info] Database yang kami gunakan sengaja tidak kami kunci untuk memudahkan pengaturan bagi yang memahami database pada kondisi tertentu
+
+***
+## Versi Publish hingga saat ini
+### Bel Sekolah Gratis Rev. 22.08.17 (Terbaru)
+- [Penambahan] Fitur untuk merubah Logo Sekolah sendiri
+- [Penambahan] Fitur untuk merubah Nama Sekolah sendiri
+- [Penambahan] Fitur format penulisan jam otomatis hh:mm:dd
+- [Penambahan] Fitur tanggal
+- [Penambahan] Fitur kunci jadwal
+- [Penambahan] Nada standar bel hingga jam ke 10
+- [Penambahan] Fitur cek update secara manual
+- [Penambahan] Fitur cek update otomatis pada jam 00:00:00
+- [Penambahan] Fitur cek internet secara berkala (status online /offline)
+- [Penambahan] Error handling ketika terjadi kendala jaringan
+- [Perbaikan] Penataan ulang Antar Muka
+- [Perbaikan] BUG pada "Opsi Otomatis" pada jam 00:00:00
+- [Perbaikan] BUG jendela update
+- [Perbaikan] BUG cek update otomatis saat terhubung Internet
+- [Perbaikan] Penataan ulang bahasa
+- [Perubahan] Pemisahan Hari Selasa s/d Kamis menjadi Selasa, Rabu, Kamis
+
+### ScreenShot
+
+![Bel Sekolah Gratis | Dari Indonesia untuk Indonesia | Rev. 22.08.17](https://i.ibb.co/f8TB4Hx/220817.png) ![Penyesuaian database](https://i.ibb.co/Wght36w/Proses-penyesuaian-database.png)
+![Ubah nama sekolah](https://i.ibb.co/rvD3Hs7/ubah-nama-sekolah.png) 
+
+[[Unduh](https://google.com)]
+
+***
+
+### Bel Sekolah Gratis Rev. 20.08.17
+- [Perbaikan] BUG fitur "Atur Hari Otomatis"saat pergantian hari
+- [Perbaikan] Penataan ulang bahasa
+- [Perubahan] Persyaratan sistem Netframework 4.0 untuk mendukung Sistem Operasi Windows10
+- [Perbaikan] Pembaruan tampilan antar muka
+- [Perbaikan] Perbaikan kesalahan waktu
+- [Penambahan] Fitur Cak Pembaruan Otomatis saat terhubung ke internet
+- [Penambahan] Fitur laporan bug
+
+- [Perubahan] Persyaratan Sistem Net Framework 4.0
+
+### ScreenShot
+
+![200817](https://i.ibb.co/0tvZXVC/200817.png)
+
+[[Unduh](https://google.com)]
+
+***
+
+### Bel Sekolah Gratis Rev. 17.09.30
+- [Persyaratan] Net Framework 3.5
+- [Persyaratan] Microsoft Office 2003 keatas
+- [Penambahan] Jadwal Matrikulasi
+- [Penambahan] Tab Petunjuk Penggunaan
+- [Penambahan] Tab Tentang Aplikasi
+- [Perubahan] Antar Muka Metro Framework
+- [Perbaikan] BUG Bel Otomatis
+
+### ScreenShot
+
+![170930](https://i.ibb.co/9YSfx8W/170930.png)
+
+[[Unduh](https://google.com)]
+
+***
+
+### Bel Sekolah Gratis Rev. 17.08.17
+- [Persyaratan] Net Framework 3.5
+- [Persyaratan] Microsoft Office 2003 keatas
+- [Perbaikan] BUG Bel Otomatis
+
+### ScreenShot
+![](https://i.ibb.co/nqp4ns8/170817.png)
+
+[[Unduh](https://google.com)]
+
+***
