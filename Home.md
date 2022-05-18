@@ -105,6 +105,7 @@
 ### Fitur untuk membisukan aplikasi lain
 - Klik pada tombol _Volume Mixer_
 - Klik Mute Speaker atau kecilkan volume aplikasi yang diinginkan
+- [Peringatan] Jangan mebisukan volume Master (yang berada dibagian paling kiri)
 
 ### Cek pembaruan manual dan otomatis
 - [Info] Bel akan otomatis mengecek pembaruan setiap pergantian hari dan ketika mulai dijalankan
