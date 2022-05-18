@@ -1,4 +1,5 @@
-# Selamat datang di Halaman Bel Sekolah Gratis !
+# Selamat datang di Halaman Bel Sekolah Gratis | Dari Indonesia untuk Indonesia
+
 
 ## Bel Sekolah Gratis Rev.22.08.17 dirilis !
 ![](https://asset-a.grid.id/crop/0x0:0x0/360x240/photo/2020/04/09/663219154.png)
@@ -55,7 +56,7 @@
 - Klik _(Nama Sekolah Masih Kosong)_
 - Tulis nama baru lalu klik _Enter_ atau _Terapkan_
 
-### Atur waktu secara akurat (via internet)
+### Atur waktu di komputer secara akurat (via internet)
 - Kilk pada jam
 - Setelah muncul jendela _Date and Time_ pastikan _Time Zone_ menggunakan **(UTC+07:00) Bangkok, Hanoi, Jakarta**
 - Klik tab _Internet Time_
@@ -64,7 +65,7 @@
 - Anda bisa berpindah _server_ jika update gagal
 - Klik _Oke_ untuk menyimpan
 
-### Atur jam pada setiap jadwal di hari tertentu
+### Atur jadwal pada aplikasi
 - Matikan fitur _Opsi Otomatis_ terlebih dahulu
 - Pilih jadwal hari yang akan di atur
 - Ganti keterangan, jam dan nada pada tombol Atur
@@ -82,6 +83,12 @@
 - [Tips] Klik _enter_ untuk menuju kotak jam berikutnya
 - Jangan lupa klik Simpan
 
+
+### Ganti nada bel pada jadwal
+- Klik tombol atur yang berada di sebelah kanan jam pada jadwal
+- Kemudian tentukan nada yang diinginkan kemudian klik _Open_
+- [Tips] Untuk melihat nada yang sebelumnya diterapkan, cukup letakan kunsor di atas tombol Atur
+
 ### Bel menyala otomatis saat waktunya tiba
 - [Info] Bel otomatis akan menyala ketika jadwal dan jam sudah tiba
 - [Info] Pastikan memilih hari terlebih dahulu sebelum mengatur jadwal
@@ -90,11 +97,6 @@
 ### Atur jadwal bel setiap hari otomatis (berdasarkan hari)
 - Berikan tanda centang pada Opsi Otomatis dengan cara klik pada kotak ceklist
 - [Info] Jadwal otomatis akan menyesuaikan hari dengan waktu di komputer
-
-### Tentukan nada bel di setiap jam yang berbeda
-- Klik tombol atur yang berada di sebelah kanan jam pada jadwal
-- Kemudian tentukan nada yang diinginkan kemudian klik _Open_
-- [Tips] Untuk melihat nada yang sebelumnya diterapkan, cukup letakan kunsor di atas tombol Atur
 
 ### Bonus pilihan nada bel menarik
 - [Info] Kami memberi nada _standar_ tambahan baru pada versi 22.08.17 keatas
