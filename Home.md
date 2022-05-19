@@ -111,7 +111,7 @@ Terimakasih atas kritik, saran dan support kawan semua, sehingga pembaruan Bel S
 ![Bel Sekolah Gratis | Dari Indonesia untuk Indonesia | Rev. 22.08.17](https://i.ibb.co/f8TB4Hx/220817.png) ![Penyesuaian database](https://i.ibb.co/Wght36w/Proses-penyesuaian-database.png)
 ![Ubah nama sekolah](https://i.ibb.co/rvD3Hs7/ubah-nama-sekolah.png) 
 
-[[Unduh](https://google.com)]
+[[Unduh](https://www.mediafire.com/file/5ujmjrdjnnrsfc7/BelOtomatisSetupRev.22.08.17Setup.exe/file)]
 
 ***
 
@@ -130,7 +130,7 @@ Terimakasih atas kritik, saran dan support kawan semua, sehingga pembaruan Bel S
 
 ![200817](https://i.ibb.co/0tvZXVC/200817.png)
 
-[[Unduh](https://google.com)]
+[[Unduh](https://www.mediafire.com/file/0lrbc4hdc1ubzeg/BelOtomatisSetupRev.20.08.17Setup.exe/file)]
 
 ***
 
@@ -147,7 +147,7 @@ Terimakasih atas kritik, saran dan support kawan semua, sehingga pembaruan Bel S
 
 ![170930](https://i.ibb.co/9YSfx8W/170930.png)
 
-[[Unduh](https://google.com)]
+[[Unduh](https://www.mediafire.com/file/f82rwmbiecbisu5/BelOtomatisSetupRev.17.09.30Setup.exe/file)]
 
 ***
 
@@ -155,10 +155,11 @@ Terimakasih atas kritik, saran dan support kawan semua, sehingga pembaruan Bel S
 - [Persyaratan] Net Framework 3.5
 - [Persyaratan] Microsoft Office 2003 keatas
 - [Perbaikan] BUG Bel Otomatis
+- [BUG] Database replace saat install ulang
 
 ### ScreenShot
 ![](https://i.ibb.co/nqp4ns8/170817.png)
 
-[[Unduh](https://google.com)]
+[[Unduh](https://www.mediafire.com/file/59zpoiiu8s9zri0/BelOtomatisSetupRev.17.08.17Setup.exe/file)]
 
 ***
