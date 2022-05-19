@@ -87,11 +87,6 @@ Terimakasih atas kritik, saran dan support kawan semua, sehingga pembaruan Bel S
 - [Info] Database yang kami gunakan sengaja tidak kami kunci untuk memudahkan pengaturan bagi yang memahami database pada kondisi tertentu
 
 ***
-## Riwayat Error dan cara penanganannya
-- [Error] The microsoft. ace oledb. 12.0° provider is not registered on the local machine. [Perbaikan](https://herumasadi.blogspot.com/2022/04/mengatasi-error-bel-sekolah-gratis.html)
-- [Error] Object reference not set to an instance of an object. [Perbaikan](https://herumasadi.blogspot.com/2022/04/mengatasi-error-bel-sekolah-gratis.html)
-
-***
 
 ## Versi Publish hingga saat ini
 ### Bel Sekolah Gratis Rev. 22.08.17 (Terbaru)
@@ -169,3 +164,7 @@ Terimakasih atas kritik, saran dan support kawan semua, sehingga pembaruan Bel S
 [[Unduh](https://www.mediafire.com/file/59zpoiiu8s9zri0/BelOtomatisSetupRev.17.08.17Setup.exe/file)]
 
 ***
+***
+## Riwayat Error dan cara penanganannya
+- [Error] The microsoft. ace oledb. 12.0° provider is not registered on the local machine. [Perbaikan](https://herumasadi.blogspot.com/2022/04/mengatasi-error-bel-sekolah-gratis.html)
+- [Error] Object reference not set to an instance of an object. [Perbaikan](https://herumasadi.blogspot.com/2022/04/mengatasi-error-bel-sekolah-gratis.html)
