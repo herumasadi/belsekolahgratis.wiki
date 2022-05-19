@@ -2,7 +2,7 @@
 
 
 ## Dirgahayu Republik Indonesia ke 77 | Bel Sekolah Gratis Rev.22.08.17 telah dirilis !
-Menyambut dirgahayu Republik Indonesia yang ke 77, semoga menjadi semngat baru bagi kita semua untuk turut serta berpartisipasi dalam membangun negeri. Berikut Bel Sekolah Gratis yang kami publikasikan secara cuma-cuma dan gratis. Support donasi tetap kami terima melalui daftar layanan dibawah, tidak ada paksaan dan tidak ada nominal khusus.
+Menyambut dirgahayu Republik Indonesia yang ke 77, semoga menjadi semngat baru bagi kita semua untuk turut serta berpartisipasi dalam membangun negeri. Berikut Bel Sekolah Gratis yang kami publikasikan secara cuma-cuma dan gratis. Support donasi cuma-cuma tetap kami buka melalui daftar layanan dibawah (tidak ada nominal khusus).
 
 Layanan Donasi Pengembangan Aplikasi Gratis:
 - [Transfer] BRI a/n Heru Masadi 5891-01-026620-53-3
