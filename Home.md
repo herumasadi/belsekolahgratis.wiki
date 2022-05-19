@@ -88,7 +88,7 @@ Terimakasih atas kritik, saran dan support kawan semua, sehingga pembaruan Bel S
 
 ***
 ## Error yang kadang terjadi
-- [Info] Beberapa kasus error yang pernah dilapurkan dan cara penganannya [https://herumasadi.blogspot.com/2022/04/mengatasi-error-bel-sekolah-gratis.html](MASUK)
+- [Info] Beberapa kasus error yang pernah dilapurkan dan cara penganannya [MASUK](https://herumasadi.blogspot.com/2022/04/mengatasi-error-bel-sekolah-gratis.html)
 ***
 
 ## Versi Publish hingga saat ini
