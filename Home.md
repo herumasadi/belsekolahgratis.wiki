@@ -87,8 +87,10 @@ Terimakasih atas kritik, saran dan support kawan semua, sehingga pembaruan Bel S
 - [Info] Database yang kami gunakan sengaja tidak kami kunci untuk memudahkan pengaturan bagi yang memahami database pada kondisi tertentu
 
 ***
-## Error yang kadang terjadi
-- [Info] Beberapa kasus error yang pernah dilapurkan dan cara penganannya [MASUK](https://herumasadi.blogspot.com/2022/04/mengatasi-error-bel-sekolah-gratis.html)
+## Riwayat Error dan Penanganan
+- [Error] he microsoft. ace oledb. 12.0° provider is not registered on the local machine.[Perbaikan](https://herumasadi.blogspot.com/2022/04/mengatasi-error-bel-sekolah-gratis.html)
+- [Error] Object reference not set to an instance of an object.[Perbaikan](https://herumasadi.blogspot.com/2022/04/mengatasi-error-bel-sekolah-gratis.html)
+
 ***
 
 ## Versi Publish hingga saat ini
