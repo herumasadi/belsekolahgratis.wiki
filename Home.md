@@ -169,4 +169,4 @@ Terimakasih atas kritik, saran dan support kawan semua, sehingga pembaruan Bel S
 - [Error] The microsoft. ace oledb. 12.0° provider is not registered on the local machine. [Perbaikan](https://herumasadi.blogspot.com/2022/04/mengatasi-error-bel-sekolah-gratis.html)
 - [Error] Object reference not set to an instance of an object. [Perbaikan](https://herumasadi.blogspot.com/2022/04/mengatasi-error-bel-sekolah-gratis.html)
 
-Bergabunglah bersama kami di forum untuk informasi lebihl anjut via [Group WhatsApp](https://chat.whatsapp.com/KQC02nauGdE18y0dsyWT5E)
+Bergabunglah bersama kami di forum untuk informasi lebih lanjut via [Group WhatsApp](https://chat.whatsapp.com/KQC02nauGdE18y0dsyWT5E)
