@@ -87,6 +87,10 @@ Terimakasih atas kritik, saran dan support kawan semua, sehingga pembaruan Bel S
 - [Info] Database yang kami gunakan sengaja tidak kami kunci untuk memudahkan pengaturan bagi yang memahami database pada kondisi tertentu
 
 ***
+## Error yang kadang terjadi
+- [Info] Beberapa kasus error yang pernah dilapurkan dan cara penganannya [https://herumasadi.blogspot.com/2022/04/mengatasi-error-bel-sekolah-gratis.html](MASUK)
+***
+
 ## Versi Publish hingga saat ini
 ### Bel Sekolah Gratis Rev. 22.08.17 (Terbaru)
 - [Penambahan] Fitur untuk merubah Logo Sekolah sendiri
